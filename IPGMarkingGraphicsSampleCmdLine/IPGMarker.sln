@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33801.468
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IPGMarker", "IPGMarker\IPGMarker.csproj", "{3597E6A4-E9FF-4FBA-9F3C-A2F7B344AF6E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3597E6A4-E9FF-4FBA-9F3C-A2F7B344AF6E}.Debug|x86.ActiveCfg = Debug|x86
+		{3597E6A4-E9FF-4FBA-9F3C-A2F7B344AF6E}.Debug|x86.Build.0 = Debug|x86
+		{3597E6A4-E9FF-4FBA-9F3C-A2F7B344AF6E}.Release|x86.ActiveCfg = Release|x86
+		{3597E6A4-E9FF-4FBA-9F3C-A2F7B344AF6E}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA9B053B-49A1-4F1E-9CA5-650A8EC20952}
+	EndGlobalSection
+EndGlobal
